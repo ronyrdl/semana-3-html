@@ -1,0 +1,195 @@
+@font-face {
+  font-family: fuente;
+  src: url("GlacialIndifference-Regular.otf");
+}
+
+
+$primary: #ff9800;
+$primary-dark: #e68a00;
+$bg-dark: #121212;
+$text-light: #ffffff;
+
+body {
+  font-family: fuente;
+  background-color: $bg-dark;
+  color: $text-light;
+}
+
+
+header {
+  text-align: center;
+  padding: 30px;
+  background-color: #1c1c1c;
+  border-bottom: 2px solid $primary;
+
+  h1 {
+    color: $primary;
+  }
+
+  nav {
+    ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    li {
+      display: inline-block;
+    }
+  }
+}
+
+
+main {
+  text-align: center;
+  padding: 20px;
+}
+
+/* TEXT */
+.text-b {
+  color: $primary;
+}
+
+
+.section {
+  max-width: 800px;
+  margin: auto;
+  padding: 20px;
+
+  p {
+    line-height: 1.6;
+    opacity: 0.9;
+  }
+}
+
+
+.container {
+  max-width: 900px;
+  margin: auto;
+  padding: 20px;
+}
+
+
+img {
+  width: 80%;
+  border-radius: 10px;
+  margin: 10px 0 30px;
+  border: 2px solid $primary;
+}
+
+
+.but {
+  background-color: $primary;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+  color: white;
+
+  &:hover {
+    background-color: $primary-dark;
+    transform: scale(1.05);
+  }
+}
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-width: 500px;
+  margin: auto;
+}
+
+.form input,
+.form textarea {
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+  font-family: fuente;
+}
+
+.form textarea {
+  resize: none;
+}
+
+.form input:focus,
+.form textarea:focus {
+  border: 2px solid #ff9800;
+}
+// semana 2
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); 
+  gap: 30px; 
+  padding: 20px;
+  max-width: 1000px;
+  margin: 0 auto;
+
+  .project-card {
+    background-color: #1c1c1c;
+    padding: 15px;
+    border-radius: 12px;
+    border: 1px solid rgba($primary, 0.3);
+    transition: transform 0.3s ease;
+
+    &:hover {
+      transform: translateY(-5px);
+      border-color: $primary;
+    }
+
+    img {
+      width: 100%; 
+      height: auto;
+      margin-bottom: 15px;
+      border: none; 
+    }
+
+    h3 {
+      color: $primary;
+      margin-bottom: 10px;
+    }
+
+    p {
+      font-size: 0.9rem;
+      opacity: 0.8;
+    }
+  }
+}
+
+#menu {
+  font-size: 20px;
+  color: white;
+  display: none; 
+  background: $primary;
+  border-radius: 10px;
+  border: 1px $primary-dark;
+  width: 20%;
+  height: 5%;
+  cursor: pointer;
+}
+
+.menu {
+  align-items: center;
+  list-style: none;
+  gap: 10px;
+  
+}
+//semana 3 movile 
+@media (max-width: 480px) {
+
+  #menu {
+    
+    display: block; 
+  }
+
+  .menu {
+    display: none;
+    flex-direction: column;
+    padding: 10px;
+  }
+
+  .menu.active {
+    display: flex;
+  }
+}

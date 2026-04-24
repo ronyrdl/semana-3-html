@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio</title>
+    <link rel="stylesheet" href="/assets/css/style.css">
+</head>
+
+<body>
+
+<header>
+    <h1 class="text-b">My Portafolio</h1>
+
+<nav>
+    <ul class="menu">
+        <li class="menu-item">
+            <a href="mascotas.html">
+                <button class="but">Pets Project</button>
+            </a>
+        </li>
+    </ul>
+</nav>
+
+<button id="menu" onclick="showMenu()">≡</button>
+</header>
+
+<main>
+
+    <section class="section">
+        <h2 class="text-b">About Me</h2>
+        <p>
+            Hi, my name is Ronaldo Rodriguez de Lima. I am a 20-year-old student currently studying
+            at Universidad de Barranquilla and Riwi. I am passionate about technology, software development,
+            and building real-world projects that solve problems.
+        </p>
+
+        <p>
+            I enjoy learning new programming tools and improving my skills in web development.
+            I have worked on several projects, but my most important one is called <b>Mana Food</b>.
+        </p>
+    </section>
+
+    <section class="section">
+        <h2 class="text-b">What is Mana Food?</h2>
+
+        <p>
+            Mana Food is a restaurant management system that I developed using HTML, CSS, JavaScript,
+            Node.js, and SQL. The system helps manage orders, products, and sales in a simple and automated way.
+        </p>
+
+        <a href="https://github.com/ronyrdl/pagina-mana.git">
+            <button class="but">View Code on GitHub</button>
+        </a>
+    </section>
+
+    <div class="container">
+
+      <h2 class="text-b">System Overview</h2>
+<div class="projects-grid">
+    <div class="project-card">
+        <img src="img/login.png" alt="Login page">
+        <h3>Login System</h3>
+        <p>Secure access for authorized users.</p>
+    </div>
+
+    <div class="project-card">
+        <img src="img/panel.png" alt="Dashboard panel">
+        <h3>Dashboard Panel</h3>
+        <p>Main control center for orders and stats.</p>
+    </div>
+
+    <div class="project-card">
+        <img src="img/pedidos.png" alt="Orders section">
+        <h3>Orders Section</h3>
+        <p>Manage, print, and track active orders.</p>
+    </div>
+
+    <div class="project-card">
+        <img src="img/final.png" alt="Final report">
+        <h3>Final Report</h3>
+        <p>Sales analysis and PDF exporting.</p>
+    </div>
+</div>
+
+    </div>
+
+</main>
+<section class="section">
+    <h2 class="text-b">Contact Me</h2>
+
+    <p>
+        If you want to talk with me, collaborate on a project, or just say hello,
+        you can send me a message using this form.
+    </p>
+
+    <form class="form">
+        <input type="text" placeholder="Your name" required>
+
+        <input type="email" placeholder="Your email" required>
+
+        <textarea placeholder="Your message" rows="5" required></textarea>
+
+        <button class="but" type="submit">Send Message</button>
+    </form>
+</section>
+<script src="js/main.js"></script>
+</body>
+</html>

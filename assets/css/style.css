@@ -1,0 +1,168 @@
+@font-face {
+  font-family: fuente;
+  src: url("GlacialIndifference-Regular.otf");
+}
+body {
+  font-family: fuente;
+  background-color: #121212;
+  color: #ffffff;
+}
+
+header {
+  text-align: center;
+  padding: 30px;
+  background-color: #1c1c1c;
+  border-bottom: 2px solid #ff9800;
+}
+header h1 {
+  color: #ff9800;
+}
+header nav ul {
+  list-style: none;
+  padding: 0;
+}
+header nav li {
+  display: inline-block;
+}
+
+main {
+  text-align: center;
+  padding: 20px;
+}
+
+/* TEXT */
+.text-b {
+  color: #ff9800;
+}
+
+.section {
+  max-width: 800px;
+  margin: auto;
+  padding: 20px;
+}
+.section p {
+  line-height: 1.6;
+  opacity: 0.9;
+}
+
+.container {
+  max-width: 900px;
+  margin: auto;
+  padding: 20px;
+}
+
+img {
+  width: 80%;
+  border-radius: 10px;
+  margin: 10px 0 30px;
+  border: 2px solid #ff9800;
+}
+
+.but {
+  background-color: #ff9800;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+  color: white;
+}
+.but:hover {
+  background-color: #e68a00;
+  transform: scale(1.05);
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-width: 500px;
+  margin: auto;
+}
+
+.form input,
+.form textarea {
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+  font-family: fuente;
+}
+
+.form textarea {
+  resize: none;
+}
+
+.form input:focus,
+.form textarea:focus {
+  border: 2px solid #ff9800;
+}
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px;
+  padding: 20px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+.projects-grid .project-card {
+  background-color: #1c1c1c;
+  padding: 15px;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 152, 0, 0.3);
+  transition: transform 0.3s ease;
+}
+.projects-grid .project-card:hover {
+  transform: translateY(-5px);
+  border-color: #ff9800;
+}
+.projects-grid .project-card img {
+  width: 100%;
+  height: auto;
+  margin-bottom: 15px;
+  border: none;
+}
+.projects-grid .project-card h3 {
+  color: #ff9800;
+  margin-bottom: 10px;
+}
+.projects-grid .project-card p {
+  font-size: 0.9rem;
+  opacity: 0.8;
+}
+
+#menu {
+  font-size: 20px;
+  color: white;
+  display: none;
+  background: #ff9800;
+  border-radius: 10px;
+  border: 1px #e68a00;
+  width: 20%;
+  height: 5%;
+  cursor: pointer;
+}
+
+.menu {
+  align-items: center;
+  list-style: none;
+  gap: 10px;
+}
+
+@media (max-width: 480px) {
+  #menu {
+    display: block;
+  }
+  .menu {
+    display: none;
+    flex-direction: column;
+    padding: 10px;
+  }
+  .menu.active {
+    display: flex;
+  }
+}
+
+/*# sourceMappingURL=style.css.map */

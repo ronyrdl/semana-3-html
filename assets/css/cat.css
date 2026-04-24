@@ -1,0 +1,65 @@
+@font-face {
+  font-family: fuente;
+  src: url("GlacialIndifference-Regular.otf");
+}
+body {
+  font-family: fuente;
+  background-color: #121212;
+  margin: 0;
+  color: white;
+  text-align: center;
+}
+
+.cat {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  padding: 20px;
+}
+
+.card {
+  background-color: #1c1c1c;
+  padding: 15px;
+  border-radius: 10px;
+  border: 2px solid #ff9800;
+  transition: 0.3s;
+  flex: 1 1 300px;
+  max-width: 350px;
+}
+.card:hover {
+  transform: scale(1.03);
+  box-shadow: 0px 0px 15px rgba(255, 152, 0, 0.4);
+}
+.card img {
+  width: 100%;
+  border-radius: 10px;
+  height: 200px;
+  object-fit: cover;
+}
+
+.grid-variant {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+}
+.grid-variant .card:first-child {
+  grid-column: span 2;
+}
+
+.but {
+  background-color: #ff9800;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: bold;
+  color: white;
+  transition: 0.3s;
+}
+.but:hover {
+  filter: brightness(1.2);
+  transform: translateY(-2px);
+}
+
+/*# sourceMappingURL=cat.css.map */
